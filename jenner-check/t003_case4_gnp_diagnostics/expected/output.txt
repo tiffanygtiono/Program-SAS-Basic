@@ -1,0 +1,186 @@
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     1
+
+                                      Obs      GNP     Invest     CPI    Interest
+
+                                        1     621.7     109.9    39.7      5.18
+                                        2     577.9      98.6    41.8      7.00
+                                        3     626.0     111.8    45.5      6.28
+                                        4     624.0     111.2    46.3      6.53
+                                        5     677.0     116.5    51.2      4.80
+                                        6     706.8     140.0    51.7      8.16
+                                        7     695.1     129.6    55.8      6.91
+                                        8     741.7     138.2    57.7      4.84
+                                        9     778.8     146.3    59.9      3.52
+                                       10     752.1     153.5    62.9      7.52
+                                       11     815.7     167.8    65.0      4.83
+                                       12     835.9     167.7    68.8      5.52
+                                       13     809.8     165.1    69.8      7.43
+                                       14     862.9     185.2    71.0      5.34
+                                       15     887.3     190.9    74.7      5.75
+                                       16     899.0     187.8    77.7      6.36
+                                       17     921.6     198.0    80.6      5.03
+                                       18     925.7     197.5    81.9      6.68
+                                       19     968.6     206.4    86.4      4.91
+                                       20     958.5     206.7    88.2      5.43
+                                       21     996.1     216.6    90.2      5.47
+                                       22     998.5     216.1    93.5      5.50
+                                       23    1031.0     232.0    95.1      6.24
+                                       24    1059.8     239.7    97.7      5.78
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GNP                                                 
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   3      474488    158163   2886.36    <.0001
+                          Error                  20  1095.93131  54.79657                    
+                          Corrected Total        23      475584                              
+
+                               Root MSE             7.40247    R-Square            0.9977
+                               Dependent Mean     823.81250    Adj R-Sq            0.9973
+                               Coeff Var            0.89856
+
+                                                  Parameter Estimates                                                  
+
+                                                                                       Heteroscedasticity Consistent
+                      Parameter  Standard                                  Variance                                    
+ Variable         DF   Estimate     Error   t Value  Pr > |t|  Tolerance  Inflation  Standard Error   t Value  Pr > |t|
+ ---------  --------  ---------  --------  --------  --------  ---------  ---------  --------------  --------  --------
+ Intercept         1  315.65569  11.55384     27.32    <.0001          .          0        10.36899     30.44    <.0001
+ Invest            1    2.13151   0.23430      9.10    <.0001    0.02439   41.00567         0.22379      9.52    <.0001
+ CPI               1    2.92204   0.55269      5.29    <.0001    0.02438   41.02496         0.52901      5.52    <.0001
+ Interest          1   -8.73167   1.46613     -5.96    <.0001    0.97208    1.02872         1.58170     -5.52    <.0001
+
+                                 Heteroscedasticity Consistent Covariance of Estimates
+
+                                 Variable   Intercept    Invest       CPI   Interest
+                                 ---------  ---------  --------  --------  ---------
+                                 Intercept  107.51598  -1.04612   2.20470  -14.40014
+                                 Invest      -1.04612   0.05008  -0.11752    0.13319
+                                 CPI          2.20470  -0.11752   0.27985   -0.32050
+                                 Interest   -14.40014   0.13319  -0.32050    2.50178
+
+                                     Collinearity Diagnostics (intercept adjusted)              
+
+                                                                   Proportion of Variation
+                         Number  Eigenvalue  Condition Index      Invest         CPI    Interest
+                       --------  ----------  ---------------  ----------  ----------  ----------
+                              1     2.04090          1.00000     0.00568     0.00568     0.02315
+                              2     0.94683          1.46816  0.00063162  0.00061981     0.97677
+                              3     0.01227         12.89808     0.99369     0.99370  0.00008128
+
+                                     Test of First and Second Moment Specification
+
+                                           DF  Chi-Square  Pr > ChiSq
+                                     --------  ----------  ----------
+                                            9       13.49      0.1415
+
+                                   
+                                          -------------------------  --------
+                                          Durbin-Watson D               2.143
+                                          Number of Observations           24
+                                          1st Order Autocorrelation    -0.074
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GNP                                                 
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   1      470935     470935   2228.43    <.0001
+                          Error                  22  4649.27450  211.33066                    
+                          Corrected Total        23      475584                               
+
+                               Root MSE            14.53722    R-Square            0.9902
+                               Dependent Mean     823.81250    Adj R-Sq            0.9898
+                               Coeff Var            1.76463
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  253.81267  12.43396     20.41    <.0001
+                              Invest            1    3.39193   0.07185     47.21    <.0001
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GNP                                                 
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   1      467983     467983   1354.53    <.0001
+                          Error                  22  7600.86476  345.49385                    
+                          Corrected Total        23      475584                               
+
+                               Root MSE            18.58746    R-Square            0.9840
+                               Dependent Mean     823.81250    Adj R-Sq            0.9833
+                               Coeff Var            2.25627
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  274.54827  15.39878     17.83    <.0001
+                              CPI               1    7.97432   0.21667     36.80    <.0001
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GNP                                                 
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1     24972     24972      1.22    0.2814
+                           Error                  22    450612     20482                    
+                           Corrected Total        23    475584                              
+
+                               Root MSE           143.11659    R-Square            0.0525
+                               Dependent Mean     823.81250    Adj R-Sq            0.0094
+                               Coeff Var           17.37247
+
+                                                  Parameter Estimates                      
+
+                                                   Parameter   Standard                    
+                             Variable         DF    Estimate      Error   t Value  Pr > |t|
+                             ---------  --------  ----------  ---------  --------  --------
+                             Intercept         1  1005.11997  166.77954      6.03    <.0001
+                             Interest          1   -30.85866   27.94713     -1.10    0.2814
+

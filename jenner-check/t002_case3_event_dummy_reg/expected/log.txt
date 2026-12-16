@@ -1,0 +1,80 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data mod3;
+5          	input PERMNO Date Mkt Ret HML SMB;
+6          	datalines;
+31         ;
+32
+
+NOTE: The data set WORK.MOD3 has 24 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         data mod3; set mod3;
+34         	MktSQ=Mkt**2;
+35         	if Date < 20020730 then Dummy=0; else Dummy=1;
+36         	InterMkt=Mkt*Dummy;
+37
+38         data Ford; set mod3;
+
+NOTE: There were 24 observations read from the data set WORK.MOD3.
+NOTE: The data set WORK.MOD3 has 24 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+39         	if PERMNO=25785 then delete;
+40
+41         proc reg data=Ford;
+
+NOTE: There were 24 observations read from the data set WORK.MOD3.
+NOTE: The data set WORK.FORD has 16 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         	model MktSQ=Dummy;
+43
+44         proc reg data=mod3;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         	model Ret=Mkt;
+46         	by PERMNO;
+47         	output out=Resqr residual=resid;
+48
+49         data Resqr; set Resqr;
+NOTE: The data set WORK.RESQR has 24 observations and 10 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50         	RSQ=resid**2;
+51
+52         proc reg data=Resqr;
+
+NOTE: There were 24 observations read from the data set WORK.RESQR.
+NOTE: The data set WORK.RESQR has 24 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+53         	model RSQ=Dummy;
+54         	by PERMNO;
+55
+56         run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

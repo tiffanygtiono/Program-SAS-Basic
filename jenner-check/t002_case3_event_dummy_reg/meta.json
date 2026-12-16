@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_case3_event_dummy_reg",
+  "source_file": "case3.sas",
+  "source_blob_sha": "72f8bda12af3523803dcbf47b37485a8e22a1780",
+  "source_commit": "4f73958cf4fc3cab7944230fc7e4c0458c47266f",
+  "notes": "First part of case3.sas: MktSQ/Dummy construction, Ford subset, REG on Ford, by-PERMNO REG with residual output, squared residuals regressed on Dummy. PROC IMPORT replaced by a small mock datalines step (3 PERMNOs x 8 dates) with the same columns."
+}

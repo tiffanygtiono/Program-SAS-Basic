@@ -1,0 +1,58 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data case4;
+5          	input GNP Invest CPI Interest;
+6          	datalines;
+31         ;
+32
+
+NOTE: The data set WORK.CASE4 has 24 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         proc print data=Case4;
+34
+35         proc reg data=Case4;
+
+NOTE: There were 24 observations read from the data set WORK.CASE4.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36         	model GNP=Invest CPI Interest/ collinoint VIF TOL SPEC ACOV DW;
+37
+38         proc reg data=Case4;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39         	model GNP=Invest;
+40
+41         proc reg data=Case4;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         	model GNP=CPI;
+43
+44         proc reg data=Case4;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         	model GNP=Interest;
+46
+47         run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

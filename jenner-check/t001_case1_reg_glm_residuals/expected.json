@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-16T10:48:34.578428Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MOD1 has 20 observations and 3 variables.",
+    "NOTE: The data set WORK.RESX has 20 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
