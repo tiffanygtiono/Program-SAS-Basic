@@ -1,0 +1,66 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data mod3;
+5          	input PERMNO Date Mkt Ret HML SMB;
+6          	datalines;
+31         ;
+32
+
+NOTE: The data set WORK.MOD3 has 24 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         data mod3; set mod3;
+34         	MktSQ=Mkt**2;
+35         	if Date < 20020730 then Dummy=0; else Dummy=1;
+36         	InterMkt=Mkt*Dummy;
+37
+38         data Ford; set mod3;
+
+NOTE: There were 24 observations read from the data set WORK.MOD3.
+NOTE: The data set WORK.MOD3 has 24 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+39         	if PERMNO=25785 then delete;
+40
+41         proc reg data=Ford;
+
+NOTE: There were 24 observations read from the data set WORK.MOD3.
+NOTE: The data set WORK.FORD has 16 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         	model Ret=Mkt;
+43
+44         proc reg data=Ford;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         	model Ret=Mkt HML SMB;
+46
+47         proc glm data=Ford;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48         	model Ret=Mkt HML SMB;
+49
+50         run;
+51
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

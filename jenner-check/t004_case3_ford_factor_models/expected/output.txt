@@ -1,0 +1,108 @@
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: Ret                                                 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  77.36980  77.36980    408.46    <.0001
+                           Error                  14   2.65184   0.18942                    
+                           Corrected Total        15  80.02164                              
+
+                               Root MSE             0.43522    R-Square            0.9669
+                               Dependent Mean       1.06188    Adj R-Sq            0.9645
+                               Coeff Var           40.98610
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.61512   0.11103      5.54    <.0001
+                              Mkt               1    0.97121   0.04805     20.21    <.0001
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: Ret                                                 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   3  77.76411  25.92137    137.79    <.0001
+                           Error                  12   2.25753   0.18813                    
+                           Corrected Total        15  80.02164                              
+
+                               Root MSE             0.43374    R-Square            0.9718
+                               Dependent Mean       1.06188    Adj R-Sq            0.9647
+                               Coeff Var           40.84631
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.59356   0.11205      5.30    0.0002
+                              Mkt               1    0.98514   0.05048     19.51    <.0001
+                              HML               1   -0.08020   0.13507     -0.59    0.5637
+                              SMB               1   -0.13063   0.12068     -1.08    0.3003
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     3
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+
+                                                   The Jenner System            10:48 Wednesday, December 16, 2026     4
+
+                                                   The GLM Procedure
+                                                Dependent Variable: Ret                        
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  77.76411312  25.92137104    137.79    <.0001
+                        Error                  12   2.25753063   0.18812755                    
+                        Corrected Total        15  80.02164375                                 
+
+                                        R-Square  Coeff Var  Root MSE  Ret Mean
+                                        --------  ---------  --------  --------
+                                        0.971788   40.84631  0.433737  1.061875
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Mkt              1  77.36979894  77.36979894    411.26    <.0001
+                            HML              1   0.17385516   0.17385516      0.92    0.3554
+                            SMB              1   0.22045902   0.22045902      1.17    0.3003
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Mkt              1  71.63885979  71.63885979    380.80    <.0001
+                            HML              1   0.06632030   0.06632030      0.35    0.5637
+                            SMB              1   0.22045902   0.22045902      1.17    0.3003
+
+                                                           Standard                    
+                                Parameter      Estimate       Error   t Value  Pr > |t|
+                                ---------  ------------  ----------  --------  --------
+                                Intercept   0.593559108  0.11205177      5.30    0.0002
+                                Mkt         0.985137726  0.05048343     19.51    <.0001
+                                HML        -0.080198657  0.13507347     -0.59    0.5637
+                                SMB        -0.130634867  0.12067613     -1.08    0.3003
+

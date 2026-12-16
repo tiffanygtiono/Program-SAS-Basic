@@ -1,0 +1,67 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data mod1;
+5          	input year y x;
+6          	datalines;
+27         ;
+28
+
+NOTE: The data set WORK.MOD1 has 20 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29         proc reg data=mod1;
+30         	model y=x;
+31
+32         proc glm data=mod1;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         	model y=x;
+34         	output out=resx r=residuals;
+35
+36         proc print data=resx;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         run;
+
+NOTE: There were 20 observations read from the data set WORK.RESX.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         proc sort data=resx;
+40         	by descending residuals;
+41
+42         proc print data=resx;
+NOTE: There were 20 observations read from the data set WORK.RESX.
+NOTE: The data set WORK.RESX has 20 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43         run;
+
+NOTE: There were 20 observations read from the data set WORK.RESX.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45
+46
+47
+48

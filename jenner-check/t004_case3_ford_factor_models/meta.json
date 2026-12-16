@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_case3_ford_factor_models",
+  "source_file": "case3.sas",
+  "source_blob_sha": "72f8bda12af3523803dcbf47b37485a8e22a1780",
+  "source_commit": "4f73958cf4fc3cab7944230fc7e4c0458c47266f",
+  "notes": "Ford factor models from case3.sas (REG Ret=Mkt, REG Ret=Mkt HML SMB, GLM Ret=Mkt HML SMB) with the data-prep steps; PROC IMPORT replaced by the same mock datalines step as t002."
+}

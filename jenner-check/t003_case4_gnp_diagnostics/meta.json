@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_case4_gnp_diagnostics",
+  "source_file": "case4.sas",
+  "source_blob_sha": "91a5b9b9f42b96ede2a46b62279ecf06daf04f5b",
+  "source_commit": "4f73958cf4fc3cab7944230fc7e4c0458c47266f",
+  "notes": "case4.sas: PRINT and four PROC REG models for GNP, including COLLINOINT VIF TOL SPEC ACOV DW. PROC IMPORT replaced by a mock datalines step with columns GNP Invest CPI Interest (24 rows)."
+}

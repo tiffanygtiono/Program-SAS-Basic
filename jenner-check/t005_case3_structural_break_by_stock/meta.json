@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_case3_structural_break_by_stock",
+  "source_file": "case3.sas",
+  "source_blob_sha": "72f8bda12af3523803dcbf47b37485a8e22a1780",
+  "source_commit": "4f73958cf4fc3cab7944230fc7e4c0458c47266f",
+  "notes": "By-PERMNO REG with the Dummy and InterMkt break terms from case3.sas, with the data-prep steps; PROC IMPORT replaced by the same mock datalines step as t002."
+}
